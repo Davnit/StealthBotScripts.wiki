@@ -1,6 +1,6 @@
 **Author**: Davnit / Pyro
 
-**Description**: Monitors github repositories for new commits and announces them.
+**Description**: Monitors GitHub repositories for new commits and announces them.
 
 **Commands**:
 * /gitwatch &lt;action&gt; [repository]
