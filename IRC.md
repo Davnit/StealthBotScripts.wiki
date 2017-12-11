@@ -18,3 +18,9 @@
     * set &lt;setting&gt; &lt;value&gt;: sets the value of a setting
 * /if &lt;message&gt;: sends a message to the focused IRC channel
   * Use the /irc focus &lt;channel&gt; command to set the focused channel
+
+**Setup Example**:
+* /irc set Nickname myname
+* /irc set Server irc.freenode.net
+* /irc set AutoConnect True
+* /irc connect
