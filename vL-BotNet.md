@@ -26,6 +26,20 @@
     * aliases for subcommands
     * subcommands for chat-locking and/or prefix-boxing, listing of users, interaction with the BotNet bot-syncing user database system, interaction with the BotNet account system, interaction with the BotNet command execution system.
 
+**Settings**:
+* ConnectOnLoad *(bool, default: False)*
+* Debug *(bool, default: False)*: Show debugging messages.
+* Server *(string, default: empty)*: Server address.
+* Port *(int, default: 0x5555)*: Server port.
+* BotName *(string, default: empty)*: "hub" name
+* BotPass *(string, default: empty)*: "hub" password
+* DatabaseName *(string, default: empty)*: "database" name
+* DatabasePass *(string, default: empty)*: "database" password
+* UseAccount *(bool, default: True)*: Auto-logon to account on connect (causes the first-time prompt to appear and then is disabled)
+* AccountName *(string, default: empty)*: "account" name
+* AccountPass *(string, default: empty)*: "account" password
+* ChatDropOptions *(int, default: 0)*: Use this to set what is negotiated on logon. Will be made more clear later.
+
 **Setup Example**:
 * Server information [required]; get this from the person running the server:
   * /bn set Server &lt;IP&gt;
