@@ -1,13 +1,13 @@
 **Author**: Davnit / Pyro
 
-**Description**: Sends chat events to a Discord webhook.
+**Description**: Sends chat events from Battle.net to a Discord webhook.
 
 **Commands**: None
 
 **Settings**: _These go under [DiscordHook] in Scripts.ini_
 * Hook: The full webhook URL to post events to.
 * ShowJoins: Set to "True" to send join/leave messages to the webhook.
-* Channel: If set, only events from the specified channel will be sent.
+* Channel: If set, only events from the specified Battle.net channel will be sent.
 
 **Setup Instructions**
 * Download the script to your bot's scripts folder (Scripting menu -> Open Script Folder).
